@@ -1,0 +1,23 @@
+name: heihei_assistant
+description: HeiHei 的博越 L 助手 - 车控与蓝牙数字钥匙
+publish_to: none
+version: 2.0.71+271
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.6
+  pointycastle: ^3.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
