@@ -1,0 +1,12 @@
+{
+  "versionCode": 13,
+  "versionName": "0.1.12",
+  "apkUrl": "",
+  "parts": [
+    "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/parts/evcc-sr-view-0.1.12.apk.b64.part1",
+    "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/parts/evcc-sr-view-0.1.12.apk.b64.part2",
+    "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/parts/evcc-sr-view-0.1.12.apk.b64.part3"
+  ],
+  "notes": "两侧动画精致化（纯程序化、无场景贴图）：建筑四种立面轮换（玻璃幕墙龙骨+反光带扫过/住宅阳台栏杆空调位/办公横向窗带/商住底层商铺雨棚招牌），女儿墙压顶、屋顶退台水箱空调机组天线、侧面窗格、转角高光、基座接触阴影入口台阶；远层双层天际线雾化+楼顶轮廓多样+地平线雾带；近层人行道铺装/路缘石/非机动车道/三层树冠行道树/双臂路灯/公交站牌/交通标志/绿篱灌木花坛，高速段护栏；夜晚暖黄窗灯呼吸+商铺暖光+路灯光池+车灯光斑。三层视差绑车速、路口留缺口、前景建筑封顶不压迫、小窗降细节。车辆/行人写实贴图、本车白车黑顶、蓝引导、独立模式、苏州/临沂双地图包不变。更新包改分段下载（parts 拼接+sha256 校验），旧版需先手动装一次 0.1.12。",
+  "sha256": "a95bf25a70a000289e4c42f87f4dfdbfa310bf7e3bc1b72a7f6ce00bb86e31f7"
+}
