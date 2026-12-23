@@ -1,0 +1,55 @@
+{
+  "packs": [
+    {
+      "id": "nanjing",
+      "name": "南京",
+      "info": "南京离线包 · 46,043 条道路 · 22,826 km",
+      "bbox": [
+        118.3345905,
+        31.2267477,
+        119.2395068,
+        32.615778
+      ],
+      "size": 2280240,
+      "sha256": "bf22e8d8935e771545faa0445de05fb5a0ccc5cda08acce3f9353893031a79e7",
+      "parts": [
+        "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/cities/nanjing-roads.bin.b64.part1"
+      ]
+    },
+    {
+      "id": "shanghai",
+      "name": "上海",
+      "info": "上海离线包 · 177,569 条道路 · 46,904 km",
+      "bbox": [
+        120.8508584,
+        30.6693672,
+        123.225706,
+        31.8720185
+      ],
+      "size": 6967834,
+      "sha256": "ff915e1929de8387a9b2d5159ba859d8b9f209addbfbdbe414b87a2749d2f4bb",
+      "parts": [
+        "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/cities/shanghai-roads.bin.b64.part1",
+        "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/cities/shanghai-roads.bin.b64.part2",
+        "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/cities/shanghai-roads.bin.b64.part3"
+      ]
+    },
+    {
+      "id": "hangzhou",
+      "name": "杭州",
+      "info": "杭州离线包 · 105,061 条道路 · 40,459 km",
+      "bbox": [
+        118.339695,
+        29.188829,
+        120.725485,
+        30.564851
+      ],
+      "size": 5244828,
+      "sha256": "7448414d5bafcfe9e10aebc2871ee933a2db5e7f1624ff4a3bee791240cf9882",
+      "parts": [
+        "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/cities/hangzhou-roads.bin.b64.part1",
+        "https://raw.githubusercontent.com/1563752546-create/heihei-ios-build/main/naiwa-sr/cities/hangzhou-roads.bin.b64.part2"
+      ]
+    }
+  ]
+}
